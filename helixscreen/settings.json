@@ -13,7 +13,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 12709.966796875,
+      "rate": 19129.130859375,
       "version": "1.1.1 (334379d)"
     },
     "gcode_render_mode": 0,
@@ -95,52 +95,6 @@
       },
       {
         "phases": {
-          "CLEANING": 3
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794071587,
-        "total": 101,
-        "window": 1
-      },
-      {
-        "phases": {
-          "CLEANING": 3
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794074088,
-        "total": 93,
-        "window": 1
-      },
-      {
-        "phases": {
-          "CLEANING": 5
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794077438,
-        "total": 85,
-        "window": 1
-      },
-      {
-        "phases": {
-          "CLEANING": 3
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794090160,
-        "total": 80,
-        "window": 1
-      },
-      {
-        "phases": {
-          "CLEANING": 27,
-          "HOMING": 26
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794164343,
-        "total": 117,
-        "window": 1
-      },
-      {
-        "phases": {
           "HOMING": 47
         },
         "temp_bucket": 2,
@@ -209,6 +163,60 @@
         "timestamp": 1795906704,
         "total": 776,
         "window": 1
+      },
+      {
+        "heating": 0,
+        "phases": {
+          "SOAKING": 36
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795920601,
+        "total": 50,
+        "window": 1
+      },
+      {
+        "heating": 25,
+        "phases": {
+          "HOMING": 3,
+          "SOAKING": 64
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795923321,
+        "total": 77,
+        "window": 1
+      },
+      {
+        "heating": 11,
+        "phases": {
+          "HOMING": 10,
+          "SOAKING": 36
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795924743,
+        "total": 47,
+        "window": 1
+      },
+      {
+        "heating": 0,
+        "phases": {
+          "HOMING": 9,
+          "SOAKING": 36
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795929184,
+        "total": 46,
+        "window": 1
+      },
+      {
+        "heating": 6,
+        "phases": {
+          "HOMING": 10,
+          "SOAKING": 36
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795930058,
+        "total": 47,
+        "window": 1
       }
     ]
   },
@@ -219,8 +227,8 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"job_id\":\"000812\",\"object_height\":30.0,\"start_time\":1795905927.9521146}",
-        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_16m49s.gcode\",\"objects\":[[[29.1,29.1],[90.8,29.1],[90.8,90.8],[29.1,90.8]]]}"
+        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_53m46s.gcode\",\"job_id\":\"000816\",\"object_height\":62.0,\"start_time\":1795929138.2125435}",
+        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_53m43s.gcode\",\"objects\":[[[18.4,2.1],[100.8,2.1],[100.8,84.4],[18.4,84.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -364,7 +372,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-11-28T23:29:22Z"
+          "timestamp": "2026-11-29T03:33:53Z"
         },
         "optional": [
           "fan_generic bed_fan",
@@ -449,20 +457,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 2.8575000000003525
+            "used_h": 5.150000000000711
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 2.8575000000003525
+            "used_h": 5.150000000000711
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 2.8575000000003525
+            "used_h": 5.150000000000711
           }
         },
-        "total_h": 2.8575000000003525
+        "total_h": 5.150000000000711
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -592,7 +600,10 @@
         "hotend": "extruder"
       },
       "type": "Voron 0.2",
-      "wizard_completed": true
+      "wizard_completed": true,
+      "z_offset": {
+        "step_index": 1
+      }
     },
     "show_printer_switcher": false
   },
@@ -603,7 +614,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.1002732589840889
+        "heat_rate": 0.7302219867706299
       },
       "heater_bed": {
         "heat_rate": 5.554022789001465
