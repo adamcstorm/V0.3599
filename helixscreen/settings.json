@@ -11,6 +11,11 @@
     "dim_brightness": 30,
     "dim_sec": 0,
     "drm_device": "",
+    "gcode_3d_rate": {
+      "board": "unknown/4c/100bm/800x480/32bpp",
+      "rate": 12709.966796875,
+      "version": "1.1.1 (334379d)"
+    },
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
@@ -59,26 +64,6 @@
   },
   "print_start_history": {
     "entries": [
-      {
-        "phases": {
-          "CLEANING": 27,
-          "HOMING": 26
-        },
-        "temp_bucket": 1,
-        "timestamp": 1793686665,
-        "total": 217,
-        "window": 1
-      },
-      {
-        "phases": {
-          "CLEANING": 27,
-          "HOMING": 26
-        },
-        "temp_bucket": 1,
-        "timestamp": 1793718769,
-        "total": 242,
-        "window": 1
-      },
       {
         "phases": {
           "CLEANING": 30,
@@ -202,6 +187,28 @@
         "timestamp": 1795849512,
         "total": 317,
         "window": 1
+      },
+      {
+        "heating": 522,
+        "phases": {
+          "SOAKING": 917
+        },
+        "skipped": [],
+        "temp_bucket": 1,
+        "timestamp": 1795882098,
+        "total": 927,
+        "window": 1
+      },
+      {
+        "heating": 515,
+        "phases": {
+          "HOMING": 3,
+          "SOAKING": 762
+        },
+        "temp_bucket": 1,
+        "timestamp": 1795906704,
+        "total": 776,
+        "window": 1
       }
     ]
   },
@@ -212,8 +219,8 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_25m49s.gcode\",\"job_id\":\"000810\",\"object_height\":68.0,\"start_time\":1795849195.6357007}",
-        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_25m49s.gcode\",\"objects\":[[[26.0,12.7],[94.6,12.7],[94.6,78.6],[26.0,78.6]]]}"
+        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"job_id\":\"000812\",\"object_height\":30.0,\"start_time\":1795905927.9521146}",
+        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_16m49s.gcode\",\"objects\":[[[29.1,29.1],[90.8,29.1],[90.8,90.8],[29.1,90.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -357,7 +364,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-11-28T04:07:21Z"
+          "timestamp": "2026-11-28T23:29:22Z"
         },
         "optional": [
           "fan_generic bed_fan",
@@ -442,20 +449,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 2.4644444444447355
+            "used_h": 2.8575000000003525
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 2.4644444444447355
+            "used_h": 2.8575000000003525
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 2.4644444444447355
+            "used_h": 2.8575000000003525
           }
         },
-        "total_h": 2.4644444444447355
+        "total_h": 2.8575000000003525
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -596,7 +603,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.12738840281963348
+        "heat_rate": 0.1002732589840889
       },
       "heater_bed": {
         "heat_rate": 5.554022789001465
