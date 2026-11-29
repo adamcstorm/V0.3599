@@ -227,8 +227,8 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_53m46s.gcode\",\"job_id\":\"000816\",\"object_height\":62.0,\"start_time\":1795929138.2125435}",
-        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_53m43s.gcode\",\"objects\":[[[18.4,2.1],[100.8,2.1],[100.8,84.4],[18.4,84.4]]]}"
+        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_54m13s.gcode\",\"job_id\":\"000817\",\"object_height\":59.0,\"start_time\":1795930010.2478228}",
+        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_54m13s.gcode\",\"objects\":[[[18.4,2.1],[100.8,2.1],[100.8,84.4],[18.4,84.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -457,20 +457,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.150000000000711
+            "used_h": 5.576666666667444
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.150000000000711
+            "used_h": 5.576666666667444
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.150000000000711
+            "used_h": 5.576666666667444
           }
         },
-        "total_h": 5.150000000000711
+        "total_h": 5.576666666667444
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
