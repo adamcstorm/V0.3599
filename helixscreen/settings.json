@@ -13,7 +13,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 22573.908203125,
+      "rate": 30051.630859375,
       "version": "1.1.2 (c778a89)"
     },
     "gcode_render_mode": 0,
@@ -377,7 +377,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-05T18:03:26Z"
+          "timestamp": "2026-12-06T05:44:11Z"
         },
         "optional": [
           "fan_generic bed_fan",
