@@ -377,7 +377,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-05T06:19:20Z"
+          "timestamp": "2026-12-05T18:03:26Z"
         },
         "optional": [
           "fan_generic bed_fan",
