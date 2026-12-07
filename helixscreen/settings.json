@@ -66,16 +66,6 @@
     "entries": [
       {
         "phases": {
-          "CLEANING": 30,
-          "HOMING": 26
-        },
-        "temp_bucket": 1,
-        "timestamp": 1794092648,
-        "total": 251,
-        "window": 1
-      },
-      {
-        "phases": {
           "HOMING": 763
         },
         "temp_bucket": 1,
@@ -103,17 +93,6 @@
         "temp_bucket": 1,
         "timestamp": 1795906704,
         "total": 776,
-        "window": 1
-      },
-      {
-        "heating": 0,
-        "phases": {
-          "HOMING": 9,
-          "SOAKING": 36
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795929184,
-        "total": 46,
         "window": 1
       },
       {
@@ -221,6 +200,27 @@
         "timestamp": 1796591469,
         "total": 348,
         "window": 1
+      },
+      {
+        "heating": 561,
+        "phases": {
+          "SOAKING": 739
+        },
+        "skipped": [],
+        "temp_bucket": 1,
+        "timestamp": 1796619625,
+        "total": 753,
+        "window": 1
+      },
+      {
+        "heating": 60,
+        "phases": {
+          "SOAKING": 63
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796622073,
+        "total": 74,
+        "window": 1
       }
     ]
   },
@@ -231,8 +231,8 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"BoxTurtle-Cereal_ABS_29m22s.gcode\",\"job_id\":\"000821\",\"object_height\":6.0,\"start_time\":1796591121.5903034}",
-        "outlines": "{\"filename\":\"BoxTurtle-Cereal_ABS_29m22s.gcode\",\"objects\":[[[42.9,37.7],[47.9,32.7],[59.9,28.2],[71.9,32.7],[76.9,37.7],[76.9,61.7],[71.9,66.7],[61.4,73.2],[58.4,73.2],[47.9,66.7],[42.9,61.7],[42.9,37.7]],[[40.0,25.4],[107.9,25.4],[107.9,106.4],[40.0,106.4],[40.0,25.4]]]}"
+        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"job_id\":\"000822\",\"object_height\":30.0,\"start_time\":1796618871.8274937}",
+        "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"objects\":[[[45.0,45.0],[75.0,45.0],[75.0,75.0],[45.0,75.0],[45.0,45.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -376,7 +376,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-06T19:36:06Z"
+          "timestamp": "2026-12-07T04:47:22Z"
         },
         "optional": [
           "fan_generic bed_fan",
@@ -461,20 +461,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 8.28222222222252
+            "used_h": 8.943055555553844
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 8.28222222222252
+            "used_h": 8.943055555553844
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 8.28222222222252
+            "used_h": 8.943055555553844
           }
         },
-        "total_h": 8.28222222222252
+        "total_h": 8.943055555553844
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -606,7 +606,7 @@
       "type": "Voron 0.2",
       "wizard_completed": true,
       "z_offset": {
-        "step_index": 3
+        "step_index": 1
       }
     },
     "show_printer_switcher": false
@@ -618,7 +618,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.234511598944664
+        "heat_rate": 0.23162385821342468
       },
       "heater_bed": {
         "heat_rate": 5.645071029663086
