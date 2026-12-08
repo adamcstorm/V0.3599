@@ -65,15 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "phases": {
-          "HOMING": 763
-        },
-        "temp_bucket": 1,
-        "timestamp": 1794368922,
-        "total": 774,
-        "window": 1
-      },
-      {
         "heating": 522,
         "phases": {
           "SOAKING": 917
@@ -220,6 +211,17 @@
         "timestamp": 1796623562,
         "total": 102,
         "window": 1
+      },
+      {
+        "heating": 528,
+        "phases": {
+          "HOMING": 3,
+          "SOAKING": 768
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796668447,
+        "total": 781,
+        "window": 1
       }
     ]
   },
@@ -230,7 +232,7 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"job_id\":\"000824\",\"object_height\":30.0,\"start_time\":1796623459.404015}",
+        "last_occupied": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"job_id\":\"000826\",\"object_height\":30.0,\"start_time\":1796667666.8759146}",
         "outlines": "{\"filename\":\"sunlu-bambu-spool-adapters-pla-v47_ABS_20m29s.gcode\",\"objects\":[[[45.0,45.0],[75.0,45.0],[75.0,75.0],[45.0,75.0],[45.0,45.0]]]}"
       },
       "default_macros": {
@@ -375,7 +377,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-07T06:03:14Z"
+          "timestamp": "2026-12-07T18:20:56Z"
         },
         "optional": [
           "fan_generic bed_fan",
@@ -460,20 +462,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 9.350833333330382
+            "used_h": 9.704722222218194
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 9.350833333330382
+            "used_h": 9.704722222218194
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 9.350833333330382
+            "used_h": 9.704722222218194
           }
         },
-        "total_h": 9.350833333330382
+        "total_h": 9.704722222218194
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -617,7 +619,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.25121358036994934
+        "heat_rate": 0.2429015338420868
       },
       "heater_bed": {
         "heat_rate": 5.645071029663086
