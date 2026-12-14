@@ -19,9 +19,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.369627,
+      "frame_ms": 14.802658,
       "passed": false,
-      "version": "1.1.2 (c778a89)"
+      "version": "1.1.3 (51228a1)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -64,17 +64,6 @@
   },
   "print_start_history": {
     "entries": [
-      {
-        "heating": 522,
-        "phases": {
-          "SOAKING": 917
-        },
-        "skipped": [],
-        "temp_bucket": 1,
-        "timestamp": 1795882098,
-        "total": 927,
-        "window": 1
-      },
       {
         "heating": 515,
         "phases": {
@@ -221,6 +210,17 @@
         "timestamp": 1796705665,
         "total": 202,
         "window": 1
+      },
+      {
+        "heating": 538,
+        "phases": {
+          "HOMING": 2,
+          "SOAKING": 841
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797193752,
+        "total": 852,
+        "window": 1
       }
     ]
   },
@@ -231,8 +231,8 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"[a]_hub_ABS_1h7m.gcode\",\"job_id\":\"000829\",\"object_height\":35.0,\"start_time\":1796705462.5863187}",
-        "outlines": "{\"filename\":\"[a]_hub_ABS_1h7m.gcode\",\"objects\":[[[67.4,43.3],[77.3,36.6],[89.2,34.5],[101.0,36.6],[110.9,43.3],[108.7,84.5],[106.7,85.5],[71.7,85.5],[69.6,84.5],[67.4,43.3]],[[26.3,52.9],[65.4,52.9],[65.4,65.1],[52.8,85.5],[38.8,85.5],[26.3,65.1],[26.3,52.9]],[[53.8,35.7],[54.1,35.1],[54.7,34.7],[62.7,34.7],[63.4,35.1],[64.9,37.2],[64.9,49.1],[64.8,49.5],[64.5,49.9],[59.4,50.9],[54.6,50.0],[54.0,49.7],[53.8,49.1],[53.8,35.7]],[[9.1,85.5],[9.1,47.7],[23.2,47.8],[24.0,48.3],[24.3,49.1],[24.3,54.4],[20.5,85.5],[9.1,85.5]]]}"
+        "last_occupied": "{\"filename\":\"comp-flag (1)_ABS_11m10s.gcode\",\"job_id\":\"00082A\",\"object_height\":7.6,\"start_time\":1797192900.1777537}",
+        "outlines": "{\"filename\":\"comp-flag (1)_ABS_11m10s.gcode\",\"objects\":[[[53.1,41.2],[53.4,40.5],[54.0,40.2],[63.8,40.2],[64.2,40.6],[64.2,60.8],[64.0,61.3],[63.6,61.7],[58.6,62.6],[53.8,61.7],[53.2,61.3],[53.1,60.8],[53.1,41.2]],[[66.2,41.2],[66.5,40.5],[67.1,40.2],[78.9,40.2],[78.9,54.7],[77.2,61.1],[76.8,61.7],[71.7,62.6],[66.9,61.7],[66.3,61.3],[66.2,60.8],[66.2,41.2]],[[41.1,64.6],[78.9,64.6],[78.8,78.8],[78.4,79.4],[77.5,79.8],[72.2,79.8],[41.1,76.0],[41.1,64.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -376,7 +376,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-08T04:50:48Z"
+          "timestamp": "2026-12-13T18:15:52Z"
         },
         "optional": [
           "fan_generic bed_fan",
@@ -461,20 +461,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 10.883055555547944
+            "used_h": 11.080277777769567
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 10.883055555547944
+            "used_h": 11.080277777769567
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 10.883055555547944
+            "used_h": 11.080277777769567
           }
         },
-        "total_h": 10.883055555547944
+        "total_h": 11.080277777769567
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -618,7 +618,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2429015338420868
+        "heat_rate": 0.1342739760875702
       },
       "heater_bed": {
         "heat_rate": 5.645071029663086
