@@ -10,10 +10,10 @@
             "lane": 1,
             "map": "T0",
             "current_map": "T0",
-            "load": false,
+            "load": true,
             "prep": true,
-            "tool_loaded": false,
-            "loaded_to_hub": false,
+            "tool_loaded": true,
+            "loaded_to_hub": true,
             "material": "ABS",
             "density": 1.04,
             "diameter": 1.75,
@@ -27,13 +27,13 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 731.900574561568,
+            "weight": 702.3802364161303,
             "extruder_temp": null,
             "bed_temp": null,
             "runout_lane": "lane2",
-            "filament_status": "Prep",
-            "filament_status_led": "#bfbfbf",
-            "status": "None",
+            "filament_status": "In Tool",
+            "filament_status_led": "#0000bf",
+            "status": "Tooled",
             "dist_hub": 82.07,
             "td1_data": {}
         },
@@ -48,7 +48,7 @@
             "map": "T1",
             "current_map": "T1",
             "load": false,
-            "prep": true,
+            "prep": false,
             "tool_loaded": false,
             "loaded_to_hub": false,
             "material": "ASA",
@@ -68,21 +68,21 @@
             "extruder_temp": null,
             "bed_temp": null,
             "runout_lane": "lane1",
-            "filament_status": "Prep",
-            "filament_status_led": "#bfbfbf",
+            "filament_status": "Not Ready",
+            "filament_status_led": "#bf0000",
             "status": "None",
             "dist_hub": 82.53,
             "td1_data": {}
         }
     },
     "system": {
-        "current_load": null,
+        "current_load": "lane1",
         "num_units": 1,
         "num_lanes": 2,
         "num_extruders": 1,
         "extruders": {
             "extruder": {
-                "lane_loaded": null
+                "lane_loaded": "lane1"
             }
         },
         "bypass": {
