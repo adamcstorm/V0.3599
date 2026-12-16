@@ -75,16 +75,6 @@
         "window": 1
       },
       {
-        "heating": 89,
-        "phases": {
-          "SOAKING": 232
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796589212,
-        "total": 245,
-        "window": 1
-      },
-      {
         "heating": 189,
         "phases": {
           "HOMING": 2,
@@ -222,6 +212,17 @@
         "timestamp": 1797372776,
         "total": 47,
         "window": 1
+      },
+      {
+        "heating": 30,
+        "phases": {
+          "HOMING": 2,
+          "SOAKING": 37
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797439933,
+        "total": 48,
+        "window": 1
       }
     ]
   },
@@ -232,7 +233,7 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Anthead Brace_ABS_10m59s.gcode\",\"job_id\":\"000832\",\"object_height\":23.0,\"start_time\":1797372729.0050387}",
+        "last_occupied": "{\"filename\":\"Anthead Brace_ABS_10m59s.gcode\",\"job_id\":\"000833\",\"object_height\":23.0,\"start_time\":1797439885.0711489}",
         "outlines": "{\"filename\":\"Anthead Brace_ABS_10m59s.gcode\",\"objects\":[[[45.3,43.5],[45.3,36.7],[45.7,36.2],[55.7,32.5],[56.4,32.6],[57.5,33.2],[74.3,43.0],[74.7,43.4],[74.7,76.6],[74.3,77.0],[56.4,87.4],[55.7,87.5],[45.7,83.8],[45.3,83.3],[45.3,43.5]]]}"
       },
       "default_macros": {
@@ -462,20 +463,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 17.657777777760163
+            "used_h": 17.859166666649728
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 17.657777777760163
+            "used_h": 17.859166666649728
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 17.657777777760163
+            "used_h": 17.859166666649728
           }
         },
-        "total_h": 17.657777777760163
+        "total_h": 17.859166666649728
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -619,7 +620,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.1391848474740982
+        "heat_rate": 0.14274470508098602
       },
       "heater_bed": {
         "heat_rate": 5.645071029663086
