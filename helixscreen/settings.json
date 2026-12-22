@@ -18,8 +18,8 @@
     },
     "gcode_render_mode": 0,
     "glass_probe": {
-      "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 14.828201,
+      "board": "drm/4c/100bm/800x480/32bpp",
+      "frame_ms": 6.709204,
       "passed": false,
       "version": "1.1.4 (fc308b7)"
     },
@@ -353,6 +353,8 @@
             "filament_switch_sensor runout_sensor",
             "filament_switch_sensor TN_expanded",
             "filament_switch_sensor TN_compressed",
+            "filament_switch_sensor COMP_buffer1_expanded",
+            "filament_switch_sensor COMP_buffer1_compressed",
             "filament_switch_sensor lane1_prep",
             "filament_switch_sensor lane1_load",
             "filament_switch_sensor lane2_prep",
@@ -379,7 +381,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-17T14:37:32Z"
+          "timestamp": "2026-12-22T05:42:49Z"
         },
         "optional": [
           "fan_generic bed_fan",
