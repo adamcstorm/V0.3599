@@ -18,10 +18,10 @@
     },
     "gcode_render_mode": 0,
     "glass_probe": {
-      "board": "drm/4c/100bm/800x480/32bpp",
-      "frame_ms": 6.709204,
+      "board": "egl/4c/100bm/800x480/32bpp",
+      "frame_ms": 7.157996,
       "passed": false,
-      "version": "1.1.4 (fc308b7)"
+      "version": "1.1.5 (7304fe2)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -381,7 +381,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-23T05:03:31Z"
+          "timestamp": "2026-12-23T07:09:57Z"
         },
         "optional": [
           "fan_generic bed_fan",
