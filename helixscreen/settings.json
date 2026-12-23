@@ -65,16 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 479,
-        "phases": {
-          "SOAKING": 842
-        },
-        "temp_bucket": 1,
-        "timestamp": 1796095107,
-        "total": 857,
-        "window": 1
-      },
-      {
         "heating": 561,
         "phases": {
           "SOAKING": 739
@@ -224,6 +214,17 @@
         "timestamp": 1797920083,
         "total": 562,
         "window": 1
+      },
+      {
+        "heating": 498,
+        "phases": {
+          "HOMING": 2,
+          "SOAKING": 839
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797972616,
+        "total": 849,
+        "window": 1
       }
     ]
   },
@@ -234,8 +235,8 @@
         "keep_spool_info_on_eject": false
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"3DO Makita Blue_ABS_29m22s.gcode\",\"job_id\":\"000836\",\"object_height\":30.0,\"start_time\":1797919521.0078626}",
-        "outlines": "{\"filename\":\"3DO Makita Blue_ABS_29m22s.gcode\",\"objects\":[[[20.9,26.9],[21.0,25.9],[21.6,25.0],[22.8,24.1],[23.9,23.9],[92.9,23.9],[93.9,24.1],[95.2,25.0],[95.7,25.9],[95.9,26.9],[95.9,52.9],[95.7,54.0],[95.2,54.9],[94.4,55.5],[92.9,55.9],[23.9,55.9],[22.8,55.8],[21.9,55.2],[21.3,54.4],[20.9,52.9],[20.9,26.9]],[[43.1,58.9],[73.1,58.9],[73.1,88.9],[43.1,88.9],[43.1,58.9]]]}"
+        "last_occupied": "{\"filename\":\"comp-flag (2)_ABS_15m14s.gcode\",\"job_id\":\"000837\",\"object_height\":7.6,\"start_time\":1797971766.3848867}",
+        "outlines": "{\"filename\":\"comp-flag (2)_ABS_15m14s.gcode\",\"objects\":[[[33.8,62.0],[34.1,61.3],[34.7,61.0],[46.5,61.0],[46.5,75.6],[44.8,81.9],[44.3,82.5],[39.3,83.4],[34.5,82.6],[33.9,82.1],[33.8,81.6],[33.8,62.0]],[[33.8,37.6],[34.1,36.9],[34.7,36.6],[46.5,36.6],[46.5,51.1],[44.8,57.5],[44.3,58.0],[39.3,59.0],[34.5,58.1],[33.9,57.6],[33.8,57.2],[33.8,37.6]],[[48.5,68.2],[86.2,68.2],[86.2,82.4],[85.7,83.0],[84.9,83.4],[79.6,83.4],[48.5,79.7],[48.5,68.2]],[[48.5,51.0],[86.2,51.0],[86.2,65.2],[85.7,65.8],[84.9,66.2],[79.6,66.2],[48.5,62.5],[48.5,51.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -381,7 +382,7 @@
             "temperature_sensor chamber_bottom",
             "temperature_sensor NightOwl-ERB"
           ],
-          "timestamp": "2026-12-22T05:42:49Z"
+          "timestamp": "2026-12-22T20:35:28Z"
         },
         "optional": [
           "fan_generic bed_fan",
@@ -466,20 +467,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 18.783333333319494
+            "used_h": 19.059166666653752
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 18.783333333319494
+            "used_h": 19.059166666653752
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 18.783333333319494
+            "used_h": 19.059166666653752
           }
         },
-        "total_h": 18.783333333319494
+        "total_h": 19.059166666653752
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -623,7 +624,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.10919083654880524
+        "heat_rate": 0.0949242115020752
       },
       "heater_bed": {
         "heat_rate": 5.645071029663086
