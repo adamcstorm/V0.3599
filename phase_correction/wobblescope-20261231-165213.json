@@ -1,0 +1,205 @@
+{
+ "type": "wobblescope",
+ "session": "20261231-165213",
+ "wobblescope": {
+  "version": "0.5.1"
+ },
+ "request": {
+  "min_speed": 2.0,
+  "max_speed": 200.0,
+  "speed_increment": 2.0,
+  "size": 100.0,
+  "z_height": 20.0,
+  "accel": 3000.0,
+  "travel_speed": 120.0,
+  "chips": [
+   "adxl345"
+  ]
+ },
+ "pairs": 2,
+ "warmup": true,
+ "error": null,
+ "runs": [
+  {
+   "arm": "warm",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 115.1,
+     "extruder": 211.2
+    }
+   },
+   "start": "2026-12-31 16:52:13",
+   "session_id": "vibrations-20261231T225213Z",
+   "end": "2026-12-31 17:05:39",
+   "outcome": "complete",
+   "bytes": 17502368,
+   "sha256": "c6b611a2b421451202cf91780ed2d7ef2cb1495501a670238b2785b30dd6f5c5",
+   "pinned": true
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 115.0,
+     "extruder": 210.7
+    }
+   },
+   "start": "2026-12-31 17:05:39",
+   "session_id": "vibrations-20261231T230540Z",
+   "end": "2026-12-31 17:19:06",
+   "outcome": "complete",
+   "bytes": 18257037,
+   "sha256": "6eddf23445fed78742e3d71c8200e62afe75edacb7b8bc2bd54496b56fc0986c",
+   "pinned": true
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 115.1,
+     "extruder": 211.1
+    }
+   },
+   "start": "2026-12-31 17:19:06",
+   "session_id": "vibrations-20261231T231906Z",
+   "end": "2026-12-31 17:32:32",
+   "outcome": "complete",
+   "bytes": 18001008,
+   "sha256": "12192f68d5cec1afc82b08483015667957e44821496d94c323e16930c965d3ca",
+   "pinned": true
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 115.1,
+     "extruder": 210.8
+    }
+   },
+   "start": "2026-12-31 17:32:32",
+   "session_id": "vibrations-20261231T233232Z",
+   "end": "2026-12-31 17:45:59",
+   "outcome": "complete",
+   "bytes": 17945095,
+   "sha256": "e5465f8115c79d9f13f66c9a1f99000c13d05ddb6ed1d7b283348611bbdc1abb",
+   "pinned": true
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 115.1,
+     "extruder": 209.8
+    }
+   },
+   "start": "2026-12-31 17:45:59",
+   "session_id": "vibrations-20261231T234559Z",
+   "end": "2026-12-31 17:59:25",
+   "outcome": "complete",
+   "bytes": 17690454,
+   "sha256": "59f0ee0bd87f19c610345c364419b5713bf7e169113ae53a4a783a0add31ed95",
+   "pinned": true
+  }
+ ],
+ "kinematics": "corexy",
+ "period_mm": 0.8,
+ "meta": {
+  "time": "2026-12-31 17:59:26",
+  "plugin": "0.16.1",
+  "software": "v2026.12.00-1-gd13618c6",
+  "firmware": "Kalico",
+  "step_history": "last-edge",
+  "kinematics": "corexy",
+  "harmonics": [
+   1,
+   2,
+   4
+  ],
+  "motor_harmonics": {
+   "stepper_x": [
+    1,
+    2,
+    4
+   ],
+   "stepper_y": [
+    1,
+    2,
+    4
+   ]
+  },
+  "steppers": {
+   "stepper_x": {
+    "step_dist": 0.00625,
+    "dir_inverted": true,
+    "phases": 128,
+    "driver": "tmc2209",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 1,
+    "hstrt": 2,
+    "hend": 3,
+    "tbl": 1,
+    "en_spreadcycle": 0,
+    "tpwmthrs": 0,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 22,
+    "multistep_filt": 1,
+    "vsense": 0,
+    "run_current": 1.251,
+    "period_mm": 0.8
+   },
+   "stepper_y": {
+    "step_dist": 0.00625,
+    "dir_inverted": true,
+    "phases": 128,
+    "driver": "tmc2209",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 1,
+    "hstrt": 2,
+    "hend": 3,
+    "tbl": 1,
+    "en_spreadcycle": 0,
+    "tpwmthrs": 0,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 22,
+    "multistep_filt": 1,
+    "vsense": 0,
+    "run_current": 1.251,
+    "period_mm": 0.8
+   }
+  }
+ }
+}

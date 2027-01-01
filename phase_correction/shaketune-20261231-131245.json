@@ -1,0 +1,183 @@
+{
+ "type": "shaketune",
+ "session": "20261231-131245",
+ "command": "CREATE_VIBRATIONS_PROFILE",
+ "params": {
+  "SIZE": 100.0,
+  "Z_HEIGHT": 20.0,
+  "MAX_SPEED": 200.0,
+  "SPEED_INCREMENT": 2.0,
+  "ACCEL": 3000.0,
+  "TRAVEL_SPEED": 120.0
+ },
+ "pairs": 2,
+ "warmup": true,
+ "runs": [
+  {
+   "arm": "warm",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 33.0,
+     "extruder": 35.6
+    }
+   },
+   "start": "2026-12-31 13:12:45",
+   "end": "2026-12-31 13:26:25",
+   "stdata": "vibrationsprofile_20261231_131245.stdata",
+   "sha256": "611a42243b812fe5b01fec77a5374abfc5d5c89248ecff3b5d11c9d02261f3df"
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 33.4,
+     "extruder": 36.1
+    }
+   },
+   "start": "2026-12-31 13:26:25",
+   "end": "2026-12-31 13:40:03",
+   "stdata": "vibrationsprofile_20261231_132625.stdata",
+   "sha256": "50ffe58deb7fc8d9c63197b1d54de21c518bf00b3067390d2e222e3d5841f72d"
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 33.7,
+     "extruder": 36.5
+    }
+   },
+   "start": "2026-12-31 13:40:03",
+   "end": "2026-12-31 13:53:43",
+   "stdata": "vibrationsprofile_20261231_134003.stdata",
+   "sha256": "4ed020717c3ad1a4690a7ab2c1f0aa711cba57bab0390b14be3f26ffd1b02c70"
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 33.9,
+     "extruder": 36.9
+    }
+   },
+   "start": "2026-12-31 13:53:43",
+   "end": "2026-12-31 14:07:23",
+   "stdata": "vibrationsprofile_20261231_135343.stdata",
+   "sha256": "fbe5560ffacd6f58c0463046b1fe8189fa145addf7f13a600ac2934dd36f50ef"
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "accel_chip": "adxl345",
+    "temperatures": {
+     "heater_bed": 34.1,
+     "extruder": 37.0
+    }
+   },
+   "start": "2026-12-31 14:07:23",
+   "end": "2026-12-31 14:21:03",
+   "stdata": "vibrationsprofile_20261231_140723.stdata",
+   "sha256": "daca596beebb5ce2b108089928bae9c738225efac5b75026148ca445a025c647"
+  }
+ ],
+ "kinematics": "corexy",
+ "period_mm": 0.8,
+ "meta": {
+  "time": "2026-12-31 14:21:04",
+  "plugin": "0.16.1",
+  "software": "v2026.12.00-1-gd13618c6",
+  "firmware": "Kalico",
+  "step_history": "last-edge",
+  "kinematics": "corexy",
+  "harmonics": [
+   1,
+   2,
+   4
+  ],
+  "motor_harmonics": {
+   "stepper_x": [
+    1,
+    2,
+    4
+   ],
+   "stepper_y": [
+    1,
+    2,
+    4
+   ]
+  },
+  "steppers": {
+   "stepper_x": {
+    "step_dist": 0.00625,
+    "dir_inverted": true,
+    "phases": 128,
+    "driver": "tmc2209",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 1,
+    "hstrt": 2,
+    "hend": 3,
+    "tbl": 1,
+    "en_spreadcycle": 0,
+    "tpwmthrs": 0,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 22,
+    "multistep_filt": 1,
+    "vsense": 0,
+    "run_current": 1.251,
+    "period_mm": 0.8
+   },
+   "stepper_y": {
+    "step_dist": 0.00625,
+    "dir_inverted": true,
+    "phases": 128,
+    "driver": "tmc2209",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 1,
+    "hstrt": 2,
+    "hend": 3,
+    "tbl": 1,
+    "en_spreadcycle": 0,
+    "tpwmthrs": 0,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 22,
+    "multistep_filt": 1,
+    "vsense": 0,
+    "run_current": 1.251,
+    "period_mm": 0.8
+   }
+  }
+ }
+}

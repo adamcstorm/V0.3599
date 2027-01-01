@@ -1,0 +1,22 @@
+Wobblescope vibrations profile, phase correction OFF vs ON
+runs in recording order: off,on,on,off; 100 speeds, 2-200 mm/s toolhead speed, SIZE=100 ACCEL=3000
+
+Energy of each whole step as Shake&Tune computes it (ramps included, all axes, 0-1000 Hz; Wobblescope's own number uses the constant-speed part, below):
+  motor A (45 deg): -61 % (95 % CI -72 % ... -46 %, 2 pairs)
+  motor B (135 deg): -34 % (95 % CI -45 % ... -21 %, 2 pairs)
+  both motors:      -42 % (95 % CI -54 % ... -29 %, 2 pairs)
+  energy is amplitude squared; as amplitude: both motors -24 %
+  same-state runs differ by: OFF +4 %, ON +0 % (largest/smallest - 1)
+
+Constant-speed part only, 5-1000 Hz:
+  at the motor harmonics (H1,2,4): -46 % (95 % CI -56 % ... -35 %, 2 pairs); as amplitude -27 %
+  other motor orders (H1..16 not calibrated, line skirts): -17 % (95 % CI -40 % ... +16 %, 2 pairs)
+  far from every motor order (control, should stay ~0): -0 % (95 % CI -6 % ... +6 %, 2 pairs)
+  total: -42 % (95 % CI -52 % ... -30 %, 2 pairs)
+  the harmonics carried 90 % of the OFF energy, the control 8 %
+
+As displacement (acceleration / (2 pi f)^2, RMS over the speeds):
+  at the motor harmonics: -54 % (95 % CI -55 % ... -53 %, 2 pairs)
+  total 5-1000 Hz: -4 % (95 % CI -25 % ... +23 %, 2 pairs)
+
+Bad peaks: Shake&Tune's own count OFF 2 / ON 1 (each relative to its own maximum, NOT comparable); with OFF's threshold and scale for both: OFF 2 / ON 1
