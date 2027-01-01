@@ -56560,3 +56560,38 @@ head: cannot open '/home/astorm/fluidd/.version' for reading: No such file or di
 From https://github.com/adamcstorm/V0.3599
  * branch              main       -> FETCH_HEAD
 Already up to date.
+[main 7d9deece] Autocommit from 2026-12-31 18:00:10
+ 31 files changed, 75777 insertions(+), 687 deletions(-)
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_131245.png
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_131245.stdata
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_132625.png
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_132625.stdata
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_134003.png
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_134003.stdata
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_135343.png
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_135343.stdata
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_140723.png
+ create mode 100644 ShakeTune_results/vibrations/vibrationsprofile_20261231_140723.stdata
+ create mode 100644 phase_correction/calibration-20261231-161130.json
+ create mode 100644 phase_correction/calibration-20261231-161130.png
+ create mode 100644 phase_correction/shaketune-20261231-131245-compare.json
+ create mode 100644 phase_correction/shaketune-20261231-131245-compare.png
+ create mode 100644 phase_correction/shaketune-20261231-131245-compare.txt
+ create mode 100644 phase_correction/shaketune-20261231-131245.json
+ create mode 100644 phase_correction/verify-20261231-163815.json
+ create mode 100644 phase_correction/verify-20261231-163815.png
+ create mode 100644 phase_correction/wobblescope-20261231-113150-compare.json
+ create mode 100644 phase_correction/wobblescope-20261231-113150-compare.png
+ create mode 100644 phase_correction/wobblescope-20261231-113150-compare.txt
+ create mode 100644 phase_correction/wobblescope-20261231-113150.json
+ create mode 100644 phase_correction/wobblescope-20261231-165213-compare.json
+ create mode 100644 phase_correction/wobblescope-20261231-165213-compare.png
+ create mode 100644 phase_correction/wobblescope-20261231-165213-compare.txt
+ create mode 100644 phase_correction/wobblescope-20261231-165213.json
+To https://github.com/adamcstorm/V0.3599.git
+   6d8c2e9c..7d9deece  main -> main
+sqlite based history database found! Copying...
+head: cannot open '/home/astorm/fluidd/.version' for reading: No such file or directory
+From https://github.com/adamcstorm/V0.3599
+ * branch              main       -> FETCH_HEAD
+Already up to date.
